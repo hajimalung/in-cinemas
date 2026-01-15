@@ -1,0 +1,22 @@
+.container{
+  padding: 32px;
+  text-align: center;
+  background-color: antiquewhite;
+}
+.wrapper-container{
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.wrapper{
+  padding: 8px;
+  border: 1px solid;
+  border-color: lightgray;
+  background-color: lightcyan;
+  border-radius: 4px;
+  &-left{
+    margin-right: 10px;
+    flex: 1;
+  }
+}
