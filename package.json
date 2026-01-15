@@ -22,6 +22,8 @@
   },
   "private": true,
   "dependencies": {
+    "@angular-architects/native-federation": "^21.0.4",
+    "@angular/animations": "^20.2.0",
     "@angular/cdk": "^20.2.14",
     "@angular/common": "^20.2.0",
     "@angular/compiler": "^20.2.0",
@@ -30,10 +32,13 @@
     "@angular/material": "^20.2.14",
     "@angular/platform-browser": "^20.2.0",
     "@angular/router": "^20.2.0",
+    "@softarc/native-federation-node": "^3.3.4",
+    "es-module-shims": "^1.5.12",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
   "devDependencies": {
+    "@angular-devkit/build-angular": "^20.2.1",
     "@angular/build": "^20.2.1",
     "@angular/cli": "^20.2.1",
     "@angular/compiler-cli": "^20.2.0",

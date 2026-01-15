@@ -1,0 +1,4 @@
+{
+	"movies-list": "http://localhost:4201/remoteEntry.json",
+  "cinema-listing": "http://localhost:4202/remoteEntry.json"
+}

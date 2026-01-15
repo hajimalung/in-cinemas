@@ -7,7 +7,6 @@
   margin-top: 20px;
   display: flex;
   justify-content: center;
-  align-items: center;
 }
 .wrapper{
   padding: 8px;
@@ -18,5 +17,8 @@
   &-left{
     margin-right: 10px;
     flex: 1;
+  }
+  &-right{
+   width: 350px;
   }
 }
